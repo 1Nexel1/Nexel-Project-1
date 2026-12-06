@@ -48,5 +48,30 @@ if (selected) {
     pName.textContent = "No products selected "
 }
 
-
+const product = [
+	{ id: 1, 
+		name:'...',
+		image: 'images/src',
+		price: 8000,
+		in_stock: true,
+		units: 10,
+		category: 'wears'
+	},
+	{ id: 1, 
+		name:'...',
+		image: 'images/src',
+		price: 8000,
+		in_stock: true,
+		units: 10,
+		category: 'wears'
+	},
+	{ id: 1, 
+		name:'...',
+		image: 'images/src',
+		price: 8000,
+		in_stock: true,
+		units: 10,
+		category: 'wears'
+	}
+]
 

@@ -42,6 +42,7 @@ const order = document.querySelectorAll('.order .buy')
 function getProduct(button){
     const card = button.closest('.prdcard')
     return {
+				id: card.dataset.id,
         name: card.querySelector('.prdname').textContent.trim(),
         image: card.querySelector('img').getAttribute('src'),
         price: card.querySelector('.order p').textContent.trim()

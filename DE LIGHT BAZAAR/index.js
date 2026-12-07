@@ -40,7 +40,6 @@ adDed.forEach(function(button, index){
 const order = document.querySelectorAll('.order .buy')
 
 function getProduct(button){
-    const card = button.closest('.prdcard')
     return {
 				id: card.dataset.id,
         name: card.querySelector('.prdname').textContent.trim(),
@@ -49,6 +48,9 @@ function getProduct(button){
     }
 }
 
+document.addEventListener('click', (e) => {
+	const card = e.target.closest('prdcard')
+})
 
 function addCart(){
     bcart++

@@ -1,6 +1,5 @@
 
 const counT = document.getElementById('countcart')
-const adDed = document.querySelectorAll('.add')
 const page = document.body.dataset.page
 let bcart = Number(localStorage.getItem('bcart')) || 0
 let cartItems = JSON.parse(localStorage.getItem('cartItems')) || []
@@ -10,36 +9,11 @@ if (counT) {
     counT.textContent = bcart
     }
 }
-adDed.forEach(function(button, index){
-    const key = page + 'Added' + index
-    if(localStorage.getItem(key)){
-        button.textContent = "Added"
-    }
-    button.addEventListener('click', () => {
-        if (localStorage.getItem(key) ) {
-            return
-        }
-        localStorage.setItem(key, 'yes')
-        
-        const card = button.closest('.prdcard')
-        cartItems.push({
-            name: card.querySelector('.prdname').textContent.trim(),
-            image: card.querySelector('img').getAttribute('src'),
-            price: card.querySelector('.order p').textContent.trim()
-        })
-        localStorage.setItem('cartItems', JSON.stringify(cartItems))
-        
-        bcart++
-        localStorage.setItem('bcart', bcart)
-        button.textContent = "Added"
-        shopCart()
-        }
-     )
-})
+
 
 const order = document.querySelectorAll('.order .buy')
 
-function getProduct(button){
+function getProduct(card){
     return {
 				id: card.dataset.id,
         name: card.querySelector('.prdname').textContent.trim(),
@@ -49,7 +23,24 @@ function getProduct(button){
 }
 
 document.addEventListener('click', (e) => {
-	const card = e.target.closest('prdcard')
+	const card = e.target.closest('.prdcard')
+	if (!card) return
+
+	if (e.target.closest('.buy')) {
+		localStorage.setItem('selectedproduct', JSON.stringify(getProduct(card)))
+	}
+
+	const addButton = e.target.closest('.add')
+	if (addButton) {
+		const item = getProduct(card)
+		if (cartItems.some(i => i.id === items.id)) return
+		cartItems.push(item)
+		localStorage.setItem('cartItems', JSON.stringify(cartItems))
+		bcart++
+		localStorage.setItem('bcart', bcart)
+		addButton.textContent = 'Added'
+		shopCart()
+	}
 })
 
 function addCart(){

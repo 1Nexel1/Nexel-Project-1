@@ -28,9 +28,6 @@ addtoCart.addEventListener('click', () => {
 }
 )
 
-const toCart = document.getElementById('add')
-toCart.addEventListener('click', addCart)
-
 
 
 const pName = document.getElementById('pname')

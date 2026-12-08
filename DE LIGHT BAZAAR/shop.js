@@ -1,21 +1,21 @@
-const shelf = document.querySelector('scroll')
+const shelf = document.querySelector('.scroll')
 const pageName = document.body.dataset.page
 
 function esc(text) {
-	return string(
+	return String(
 		text
 	)
 	.replace(/&/g, '&amp;')
 	.replace(/</g, '&lt;')
-	.replace(/>/g, '&rt;')
+	.replace(/>/g, '&gt;')
 	.replace(/"/g, '&quot;')
 }
 
 function productCard(p) {
-	const inCarr = cartItems.some(item => item.id === string(p.id))
+	const inCart = cartItems.some(item => item.id === string(p.id))
 	return `<div class="prdcard" data-id="${p.id}">
       <div class="prdimg">
-        <img2 src="${esc(p.image)}" alt="${esc(p.name)}">
+        <img src="${esc(p.image)}" alt="${esc(p.name)}">
       </div>
       <p class="prdname">${esc(p.name)}</p>
       <div class="order">
@@ -31,6 +31,7 @@ function productCard(p) {
 function showProducts(list) {
 	const mine = pageName === 'index'
  ? list : list.filter(p => p.category === pageName)
-	shelf.innerHTML = mine.Length ?
-	mine.map(productCard).join('') : <p>No Products Here</p>
+	shelf.innerHTML = mine.length ?
+	mine.map(productCard).join('') : '<p>No Products Here</p>'
 		}
+showProducts(product)

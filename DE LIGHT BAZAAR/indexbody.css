@@ -394,7 +394,7 @@ p{
   color: white;
 }
 #reset{
-  display: none;
+  display: ;
 }
 
 
@@ -404,7 +404,7 @@ p{
   box-sizing: border-box;   /* keeps padding and border inside the 100% width */
   width: 100%;
   margin: 0;
-  //margin-bottom: 5px;
+  /*margin-bottom: 5px;*/
   
 }
 

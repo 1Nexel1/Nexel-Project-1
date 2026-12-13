@@ -2,6 +2,34 @@
   margin-top: 18px;
   margin-left: 20px;
 }
+.shopcart{ 
+  display:flex;
+  flex-direction: row;
+
+  transition: transform 0.3s ease;
+	align-self: flex-end;
+	
+}
+
+.shopcart a:active, .shopcart{
+    transform: scale(0.8);
+    color: #e4b486;
+}
+.carticon{ 
+  height: 50px;
+  width: 50px;
+  margin-left: 20px;
+	margin-bottom: -10px;
+	align-self: center;
+}
+.count2{ position: absolute;
+  font-size: 14px;
+  font-weight: bold;
+ 	margin-left: 42px;
+	padding-top: 10px;
+  color: black;
+
+			 }
 
 .product2{
   top: 0;
@@ -16,6 +44,7 @@
 }
 .prdwrap{ position: relative;
   display: flex;
+	flex-direction: row;
   background: linear-gradient(135deg, var(--light-gold), black, var(--purple));
   border-radius: 2px;
   height: 40px;

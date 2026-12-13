@@ -12,7 +12,7 @@ function esc(text) {
 }
 
 function productCard(p) {
-	const inCart = cartItems.some(item => item.id === string(p.id))
+	const inCart = cartItems.some(item => item.id === String(p.id))
 	return `<div class="prdcard" data-id="${p.id}">
       <div class="prdimg">
         <img src="${esc(p.image)}" alt="${esc(p.name)}">
@@ -21,8 +21,10 @@ function productCard(p) {
       <div class="order">
         <p>Price: N${esc(p.price)}</p>
         <p>${p.in_stock ? 'In Stock' : 'Out of Stock'}</p>
+				
         <a href="product.html"><button class="buy">Order</button></a>
-        <button class="add" ${p.in_stock ? '' : 'disabled'}>${inCart ? 'Added' : 'Add to cart'}</button>
+				
+        <button class="add">${inCart ? 'Added' : 'Add to cart'}</button>
       </div>
       <div class="line"></div>
     </div>`
@@ -30,7 +32,7 @@ function productCard(p) {
 
 function showProducts(list) {
 	const mine = pageName === 'index'
- ? list : list.filter(p => p.category === pageName)
+ ? list : list.filter(p => p.category.includes(pageName))
 	shelf.innerHTML = mine.length ?
 	mine.map(productCard).join('') : '<p>No Products Here</p>'
 		}

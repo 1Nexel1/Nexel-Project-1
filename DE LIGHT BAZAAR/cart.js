@@ -16,17 +16,21 @@ cartItems.forEach(function(item){
       <div class="order">
       <p>${item.price}</p>
       <p> In Stock </p>
+			
       <a href="product.html"><button class="buy"> Order </button></a>
+			
       </div>
-      
-    </div>
-    
-    <div class="line"></div>`
+      <div class="line"></div>
+    </div>`
   
   cartList.insertAdjacentHTML('beforeend', cart)
-  const orderbtn = cartList.firstElementChild.querySelector('.buy')
+	
+  const orderbtn = cartList.lastElementChild.querySelector('.buy')
+	
     orderbtn.addEventListener('click',()=>{
+			
     localStorage.setItem('selectedproduct', JSON.stringify(item))
+			
 })
 
 })

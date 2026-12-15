@@ -27,3 +27,13 @@ p{
 .order{
   grid-template-columns: 1fr;
 }
+#cartlist{ margin-top: 25px;
+  overflow-y: auto;
+  scroll-snap-align: start;
+  border-radius: 5px;
+  height: 780px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  align-content: start;
+}

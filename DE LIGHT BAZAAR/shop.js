@@ -1,5 +1,10 @@
 const shelf = document.querySelector('.scroll')
 const pageName = document.body.dataset.page
+const filterButton = document.querySelectorAll('.category input')
+
+const clickedFilter = document.querySelector('.category input:checked')
+
+let activeFilter = clickedFilter ? clickedFilter.value : 'all'
 
 function esc(text) {
 	return String(
@@ -29,11 +34,21 @@ function productCard(p) {
       <div class="line"></div>
     </div>`
 }
-
 function showProducts(list) {
 	const mine = pageName === 'index'
  ? list : list.filter(p => p.category.includes(pageName))
-	shelf.innerHTML = mine.length ?
-	mine.map(productCard).join('') : '<p>No Products Here</p>'
+	const shown = activeFilter === 'all'
+	? mine : mine.filter(p => p.category.includes(activeFilter))
+	shelf.innerHTML = shown.length ?
+	shown.map(productCard).join('') : '<p>No Products Here</p>'
 		}
+
+filterButton.forEach(radio => (
+		
+	radio.addEventListener('change',()=>{
+		activeFilter = radio.value
+		showProducts(product)
+	})
+))
+
 showProducts(product)

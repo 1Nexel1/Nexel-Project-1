@@ -11,6 +11,7 @@
   background: var(--g-gold);
   opacity: 0.5;
   transition: all 0.3s ease;
+  inset:0;
 }
 .overlay.active{
   display: block;
@@ -18,10 +19,15 @@
 .hammenu{  position: fixed;
   top: 0;
   left: 0;
-  height: 100%;
+  height: 100vh;
+  height: 100dvh;
   width: 40%;
+  box-sizing: border-box;
   padding: 15px;
   z-index: 99;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
   background: linear-gradient(135deg, var(--L-dark), var(--g-dark),var(--g-gold) );
   border-right: 1px solid #e4cd86;
   
@@ -35,7 +41,7 @@
 }
 
 .menu{
-  margin-top: 60%;
+  margin-top: 30%;
 
 
 }

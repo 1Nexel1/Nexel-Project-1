@@ -144,7 +144,6 @@ a{
   width: 100%;
   height: 100%;
   border-radius: 2px;
-
   border: none;
   margin: 0;
 
@@ -181,6 +180,7 @@ a{
 }
 
 
+
 .products{ 
   background: linear-gradient(135deg,
     var(--L-dark),
@@ -207,8 +207,8 @@ a{
 .imgwrap img{ 
   width: 100%;
   height: 100%;
-  object-fit: fill;
-  object-position: center;
+  object-fit: cover;
+  object-position: fill;
 }
 :root{
   --black:#3a352c;
@@ -320,6 +320,7 @@ a{
   display: grid;
   gap: 20px;
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  align-content: start;
 }
 .scroll a{
   text-decoration: none;
@@ -331,6 +332,7 @@ a{
   max-width: 100%;
   height: 150px;
   object-fit: cover;
+  object-position: center;
   padding: 5px;
   border-radius: 5px;
   border: 3px solid #bc9048;
@@ -368,7 +370,6 @@ html{
 
 .prdcard{
   display: flex;
-  gap: 2.5rem;
   align-items: stretch;
   justify-content: flex-start;
   margin-top: 10px;

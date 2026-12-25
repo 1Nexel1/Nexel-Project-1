@@ -13,7 +13,7 @@ cartItems.forEach(function(item){
       <p class="prdname">
         ${item.name}
       </p>
-      <div class="order">
+      <div class="order"> 
       <p>${item.price}</p>
       <p> In Stock </p>
 			
@@ -22,7 +22,7 @@ cartItems.forEach(function(item){
       </div>
       <div class="line"></div>
     </div>`
-  
+
   cartList.insertAdjacentHTML('beforeend', cart)
 	
   const orderbtn = cartList.lastElementChild.querySelector('.buy')

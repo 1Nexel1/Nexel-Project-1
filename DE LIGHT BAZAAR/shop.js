@@ -6,6 +6,13 @@ const clickedFilter = document.querySelector('.category input:checked')
 
 let activeFilter = clickedFilter ? clickedFilter.value : 'all'
 
+let text = ''
+
+const searchForm = document.getElementById('searchbar')
+const inputText = document.getElementById('text')
+const search = document.getElementById('search')
+
+
 function esc(text) {
 	return String(
 		text
@@ -37,10 +44,20 @@ function productCard(p) {
 function showProducts(list) {
 	const mine = pageName === 'index'
  ? list : list.filter(p => p.category.includes(pageName))
-	const shown = activeFilter === 'all'
-	? mine : mine.filter(p => p.category.includes(activeFilter))
-	shelf.innerHTML = shown.length ?
-	shown.map(productCard).join('') : '<p>No Products Here</p>'
+	
+	const tagFilter = activeFilter === 'all'
+	? mine : mine.filter(p => p.category.includes(activeFilter));
+
+	const words = text.split(' ')
+
+	const searchFilter = text === ''
+	? tagFilter
+	: tagFilter.filter(p => {
+		const searchable = (p.name + ' ' + p.category.join(' ')).toLowerCase()
+		return words.every(word => searchable.includes(word))
+	})
+	shelf.innerHTML = searchFilter.length ?
+	searchFilter.map(productCard).join('') : '<p>No Products Here</p>'
 		}
 
 filterButton.forEach(radio => (
@@ -50,5 +67,24 @@ filterButton.forEach(radio => (
 		showProducts(product)
 	})
 ))
+function runSearch () {
+	text = inputText.value.trim().toLowerCase()
+	 showProducts(product)
+}
+
+if (search && inputText) {
+	search.addEventListener('click', runSearch)
+}
+
+if (searchForm && inputText) {
+	searchForm.addEventListener('submit', (e) => {
+		e.preventDefault()
+		runSearch()
+	})
+}
+
+if (inputText) {
+  inputText.addEventListener('input', runSearch)
+}
 
 showProducts(product)

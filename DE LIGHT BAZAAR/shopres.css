@@ -20,16 +20,21 @@
   /* ----- header, title, nav and search (home page) ----- */
   .header { height: 54px; }
   .header h1 {
-    padding: 0 48px;
-    gap: 19px;
-    font-size: 14px;
+    gap: 20px;
+    font-size: 38px;
+    padding-right: 500px;
+    background: linear-gradient(135deg,
+      var(--dark-gold),
+    rgba(0,0,0)  40%,
+    rgba(123,45,74) 85%
+    );
   }
   .bazaar { font-size: 17px; }
   .header .hamburger { width: 30px; height: 30px; }
   .nav { height: 47px; padding: 2px 14px; }
   .nav a { font-size: 19px; }
   .carticon { width: 60px; height: 60px; }
-  .count2 { font-size: 17px; margin-left: 37px; }
+  .count2 { font-size: 17px; margin-left: 38px; }
   .sbar { margin-top: 12px; margin-bottom: 12px; width: 317px; height: 36px; }
   .searchbar input[type="text"] { font-size: 17px; }
   .search { width: 72px; height: 34px; }
@@ -54,7 +59,7 @@
   .prdimg,
   body:not([data-page="index"]) .prdimg { height: 190px; }
   .scroll { height: 735px; }
-
+}
 
 /* 900px to 1099px: 3 columns of products */
 @media screen and (min-width: 900px) and (max-width: 1099px) {
@@ -65,21 +70,70 @@
 @media screen and (min-width: 1100px) {
   .scroll { grid-template-columns: repeat(4, 1fr); }
 }
-html{
+
+.top-card:hover{
+  transform: scale(1.1);
+}
+
+.search {
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+
+/*@keyframes slide {
+  from {
+    left: 0;
+  }
+  to{
+
+  }*/
+
+  @media screen and (min-width: 500px) {
+    .count2{
+      margin-left: 38px;
+      font-size: large;
+      margin-bottom: 20px;
+    }
+    [data-page='index'] {.count2{
+      margin-left: 20px; }
+    }
+  }
+
+  @media screen and (min-width: 1080px) {
+    .count2{
+      margin-left: 43px;
+      margin-bottom: 17px;
+    }
+    [data-page='index'] {.count2{
+      margin-left: 20px; }
+    }
+  }
+
+  @media screen and (min-width 900) {
+    
+  }
+
+  .sbar{
+    position: sticky;
+    top: 55px;
+  }
+
+  /* Firefox */
+html {
   scrollbar-width: none;
+}
+
+/* IE / old Edge */
+html {
   -ms-overflow-style: none;
 }
 
-
-html::--webkit-scrollbar{
+/* Chrome, Safari, Edge (Chromium) */
+html::-webkit-scrollbar {
   display: none;
 }
 
-body::--webkit-scrollbar{
+body::-webkit-scrollbar {
   display: none;
 }
-
-
-
-
-

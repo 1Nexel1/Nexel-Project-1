@@ -5,7 +5,7 @@ const product = [
 		price: 8000,
 		in_stock: false,
 		units: 10,
-		category: ['dph', 'laptop']
+		category: ['device', 'laptop']
 	},
 	{ id: 2, 
 		name:'Sneakers',
@@ -21,7 +21,7 @@ const product = [
 		price: 8000,
 		in_stock: true,
 		units: 10,
-		category: ['dph', 'bags']
+		category: ['device', 'bags']
 	},
 	{ id: 4, 
 		name:'Gown',
@@ -61,7 +61,7 @@ const product = [
 		price: 8000,
 		in_stock: true,
 		units: 10,
-		category: ['dph', 'phones']
+		category: ['device', 'phones']
 	},
 		{ id: 9, 
 		name:'Blue Shoe',
@@ -125,7 +125,7 @@ const product = [
 		price: 8000,
 		in_stock: true,
 		units: 10,
-		category: ['dph', 'watches']
+		category: ['device', 'watches']
 	},
 	{ id: 17, 
 		name:'Slippers',
@@ -197,7 +197,7 @@ const product = [
 		price: 8000,
 		in_stock: true,
 		units: 10,
-		category: ['dph', 'watches']
+		category: ['device', 'watches']
 	},
 	{ id: 26, 
 		name:'Gold Shoe',
@@ -229,7 +229,7 @@ const product = [
 		price: 8000,
 		in_stock: true,
 		units: 10,
-		category: ['dph', 'phones']
+		category: ['device', 'phones']
 	},
 	{ id: 30, 
 		name:'Black Slide',
@@ -245,7 +245,7 @@ const product = [
 		price: 8000,
 		in_stock: true,
 		units: 10,
-		category: ['dph', 'phones']
+		category: ['device', 'phones']
 	},
 	{ id: 32, 
 		name:'Bag',

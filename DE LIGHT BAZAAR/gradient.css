@@ -10,7 +10,7 @@
   --g-gold: #0e0d0b;
 }
   
-h1, .bazaar, .light, h4, .prd, .nav a{
+h1, .bazaar, .light, h4, .prd, .nav a, .prdhead{
   display: inline-block;
   background: linear-gradient(135deg, var(--light-gold), var(--dark-gold), var(--gold) );
   background-clip: text;

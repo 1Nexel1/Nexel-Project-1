@@ -1,4 +1,436 @@
+@media screen and (min-width: 300px) {
+    .header h1{
+      font-size: 20px;
+    }
+    .nav{
+      gap: 0.6rem;
+    }
+    .nav a{
+      font-size: 11px;
+     margin-left: 5px;
+    }
+    .shopcart{
+      margin: 0;
+    }
+    .count2{
+      margin: 0;
+    }
+    .carticon{
+      margin: 0;
+    }
+    .header h1{
+      margin-top: 10px;
+      margin-left: 40px;
+    }
+    [data-page='index'] .shopcart{
+      margin-left: 8px;
+    }
+    [data-page='index'] .count2{
+      margin-left: 6px;
+      align-self: center;
+    }
+    [data-page='index'] .carticon{
+      margin-left: -20px;
+    }
+    .prdwrap .prd{
+      font-size: 16px;
+      align-self: center;
+    }
+    [data-page='wears'] .shopcart{
+      margin-left: 30px;
+      margin-bottom: -6px;
+      
+    }
+    [data-page='wears'] .count2{
+      margin-left: 20px;
+      margin-bottom: 20px;
+    }
+    [data-page='wears'] .carticon{
+      margin-left: 0;
+    }
+    
+    [data-page='wears'] .prd{
+      margin-left: 65px;
+      font-size: 15px;
+    }
+    
+    [data-page='clothing'] .prd{
+      
+      align-self: center;
+      margin-bottom: 8px;
+      margin-left: 50px;
+    }
+    [data-page='clothing'] .shopcart{
+      margin-left: 25px;
+      
+    }
+    [data-page='clothing'] .count2{
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+    [data-page='clothing'] .carticon{
+      margin-left: 0;
+      margin-bottom: -5px;
+      
+    }
+    [data-page='device'] .prd{
+      font-size: 14px;
+      margin-bottom: 5px;
+      margin-left: 40px;
+    }
+    [data-page='device'] .shopcart{
+      margin-left: -5px;
+    }
+    [data-page='device'] .count2{
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+    [data-page='device'] .carticon{
+       margin-left: 0;
+      margin-bottom: -5px;
+    }
+    .logo .DE, .logo .Baz, .logo .Shp{
+      font-size: 19px;
+      margin-left: -13px;
+    }
+    .scroll{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  @media screen and (min-width: 350px){
+    .nav{
+      gap: 0.9rem;
+    }
+    body:not([data-page='index']) .shopcart{
+      margin-bottom: -4px;
+    }
+     [data-page='wears'] .prd{
+      margin-left: 80px;
+    }
+    [data-page='wears'] .shopcart{
+      margin-left: 45px;
+    }
+    [data-page='clothing'] .prd{
+      margin-left: 70px;
+    }
+    [data-page='clothing'] .shopcart{
+      margin-left: 50px;
+    }
+    [data-page='device'] .prd{
+      margin-left: 50px;
+    }
+    [data-page='device'] .shopcart{
+      margin-left: 15px;
+    }
+  }
+  @media screen and (min-width: 380px) {
+    .nav{
+      gap: 1rem;
+    }
+    [data-page='wears'] .prd{
+      margin-left: 90px;
+    }
+    [data-page='wears'] .shopcart{
+      margin-left: 60px;
+    }
+    [data-page='clothing'] .prd{
+      margin-left: 90px;
+    }
+    [data-page='clothing'] .shopcart{
+      margin-left: 40px;
+    }
+    [data-page='device'] .prd{
+      margin-left: 70px;
+    }
+    [data-page='device'] .shopcart{
+      margin-left: 20px;
+    }
+  }
+  @media screen and (min-width: 400px) {
+    .header h1{
+      margin-left: 60px;
+    }
+    .nav .shopcart{
+      margin-left: 0px;
+    }
+    .prdwrap .shopcart{
+      margin-left: 30px;
+    }
+    
+    .prdwrap .prd{
+      margin-left: 80px;
+      font-size: 18px;
+    }
+    .shopcart{
+      margin-bottom: 5px;
+    }
+    body:not([data-page='index']).shopcart{
+      margin-bottom: -5px;
+    }
+     [data-page='index'] .prdwrap .prd{
+      margin-left: 140px;
+    }
+    [data-page='index'] .prdwrap .shopcart{
+      margin-left: 70px;
+    }
+    [data-page='wears'] .prdwrap .prd{
+      margin-left: 100px;
+    }
+    [data-page='wears'] .prdwrap .shopcart{
+      margin-left: 70px;
+      margin-bottom: -5px;
+    }
+    [data-page='clothing'] .prdwrap .prd{
+      margin-left: 80px;
+    }
+    [data-page='clothing'] .prdwrap .shopcart{
+      margin-left: 90px;
+      margin-bottom: -2px;
+    }
+    [data-page='device'] .prdwrap .prd{
+      margin-left: 55px;
+    }
+    [data-page='device'] .shopcart{
+      margin-left: 30px;
+      margin-bottom: -4px;
+    }
+    
+  }
+  @media screen and (min-width: 440px) {
+    .header h1{
+      font-size: 24px;
+    }
+    .header span{
+      margin-left: 5px;
+    }
+    .header h1{
+      margin-left: 60px;
+    }
+    .nav{
+      gap: 2rem;
+    }
+    .nav a{
+      font-size: 12px;
+    }
+    .nav .shopcart{
+      margin-left: 0px;
+    }
+    [data-page='index'] .nav .shopcart{
+      margin-left: 15px;
+    }
+    [data-page='wears'] .prdwrap .prd{
+      margin-left: 90px;
+    }
+    [data-page='wears'] .prdwrap .shopcart{
+      margin-left: 100px;
+      margin-bottom: -5px;
+    }
+    [data-page='clothing'] .prdwrap .prd{
+      margin-left: 70px;
+    }
+    [data-page='clothing'] .prdwrap .shopcart{
+      margin-left: 115px;
+      margin-bottom: -2px;
+    }
+    [data-page='device'] .prdwrap .prd{
+      margin-left: 60px;
+    }
+    [data-page='device'] .prdwrap .shopcart{
+      margin-left: 40px;
+      margin-bottom: -4px;
+    }
+    .prdwrap .prd{
+      font-size: 18px;
+    }
+  }
+  @media screen and (min-width: 480px) {
+    [data-page='index'] .shopcart{
+      margin-left: 30px;
+    }
+  } 
 
+   @media screen and (min-width: 500px) {
+      .nav a{
+        margin-left:16px;
+      }
+      [data-page='index'] .shopcart{
+        margin-left: 10px;
+      }
+      [data-page='index'] .count2{
+        margin-left: 16px;
+      }
+      [data-page='wears'] .prdwrap .prd{
+        margin-left: 155px;
+      }
+      [data-page='wears'] .prdwrap .shopcart{
+        margin-left: 120px;
+        margin-bottom: -5px;
+      }
+      [data-page='clothing'] .prdwrap .prd{
+        margin-left: 140px;
+      }
+      [data-page='clothing'] .prdwrap .shopcart{
+        margin-left: 115px;
+        margin-bottom: -2px;
+      }
+      [data-page='device'] .prdwrap .prd{
+        margin-left: 120px;
+      }
+      [data-page='device'] .prdwrap .shopcart{
+        margin-left: 65px;
+        margin-bottom: -4px;
+      } 
+    }
+    @media screen and (min-width: 560px){
+      [data-page='index'] .nav{
+        gap: 2.5rem;
+      }
+      [data-page='index'] .shopcart{
+        margin-left: 20px;
+      }
+      [data-page='wears'] .prdwrap .prd{
+        margin-left: 60px;
+      }
+      [data-page='wears'] .prdwrap .shopcart{
+        margin-left: 260px;
+        margin-bottom: -5px;
+      }
+      [data-page='clothing'] .prdwrap .prd{
+        margin-left: 60px;
+      }
+      [data-page='clothing'] .prdwrap .shopcart{
+        margin-left: 255px;
+        margin-bottom: -2px;
+      }
+      [data-page='device'] .prdwrap .prd{
+        margin-left: 60px;
+      }
+      [data-page='device'] .prdwrap .shopcart{
+        margin-left: 165px;
+        margin-bottom: -4px;
+      }
+    }
+    @media screen and (min-width: 600px) {
+      [data-page='index'] .nav{
+        gap: 3rem;
+      }
+      [data-page='index'] .shopcart{
+        margin-left: 20px;
+      }
+      [data-page='wears'] .prdwrap .prd{
+        margin-left: 80px;
+      }
+      [data-page='wears'] .prdwrap .shopcart{
+        margin-left: 270px;
+        margin-bottom: -5px;
+      }
+      [data-page='clothing'] .prdwrap .prd{
+        margin-left: 90px;
+      }
+      [data-page='clothing'] .prdwrap .shopcart{
+        margin-left: 190px;
+        margin-bottom: -2px;
+      }
+      [data-page='device'] .prdwrap .prd{
+        margin-left: 90px;
+      }
+      [data-page='device'] .prdwrap .shopcart{
+        margin-left: 170px;
+        margin-bottom: -4px;
+      }
+    }
+    @media screen and (min-width: 690px) {
+      [data-page='index'] .header h1{
+        font-size: 24px;
+        margin-left: 70px;
+        
+      }
+      [data-page='index'] .nav{
+        gap: 3.5rem;
+      }
+      [data-page='index'] .nav a{
+        font-size: 14px;
+      }
+      [data-page='index'] .shopcart{
+        margin-left: 20px;
+      }
+      [data-page='wears'] .prdwrap .prd{
+        margin-left: 80px;
+      }
+      [data-page='wears'] .prdwrap .shopcart{
+        margin-left: 350px;
+        margin-bottom: -5px;
+      }
+      [data-page='clothing'] .prdwrap .prd{
+        margin-left: 80px;
+      }
+      [data-page='clothing'] .prdwrap .shopcart{
+        margin-left: 350px;
+        margin-bottom: -2px;
+      }
+      [data-page='device'] .prdwrap .prd{
+        margin-left: 90px;
+      }
+      [data-page='device'] .prdwrap .shopcart{
+        margin-left: 245px;
+        margin-bottom: 0px;
+      }
+      .count2{
+        padding-bottom: 1px;
+      }
+      .searchbar .text{
+        width: 60%;
+        margin-left: 140px;
+        gap: 0;
+      }
+    }
+    @media screen and (min-width: 750px) {
+      body:not([data-page='index']) .prdwrap .prd{
+        font-size: 18px;
+      }
+      [data-page='index'] .header h1{
+        margin-left: 80px;
+      }
+      [data-page='index'] .nav{
+        gap: 4.0rem;
+      }
+      [data-page='index'] .nav a{
+        font-size: 14px;
+      }
+      [data-page='index'] .shopcart{
+        margin-left: 20px;
+      }
+      [data-page='wears'] .prdwrap .prd{
+        margin-left: 80px;
+      }
+      [data-page='wears'] .prdwrap .shopcart{
+        margin-left: 410px;
+        margin-bottom: -5px;
+      }
+      [data-page='clothing'] .prdwrap .prd{
+        margin-left: 80px;
+      }
+      [data-page='clothing'] .prdwrap .shopcart{
+        margin-left: 4100px;
+        margin-bottom: -2px;
+      }
+      [data-page='device'] .prdwrap .prd{
+        margin-left: 90px;
+      }
+      [data-page='device'] .prdwrap .shopcart{
+        margin-left: 310px;
+        margin-bottom: -2px;
+      }
+      .count2{
+        padding-bottom: 1px;
+      }
+      .searchbar .text{
+        width: 60%;
+        margin-left: 140px;
+        gap: 0;
+      }
+    }
 
 
 /* ---------- LAPTOPS AND DESKTOPS: 900px and wider ----------
@@ -75,10 +507,6 @@
   transform: scale(1.1);
 }
 
-.search {
-  cursor: pointer;
-  flex-shrink: 0;
-}
 
 
 /*@keyframes slide {
@@ -89,17 +517,7 @@
 
   }*/
 
-  @media screen and (min-width: 500px) {
-    .count2{
-      margin-left: 38px;
-      font-size: large;
-      margin-bottom: 20px;
-    }
-    [data-page='index'] {.count2{
-      margin-left: 20px; }
-    }
-  }
-
+ 
   @media screen and (min-width: 1080px) {
     .count2{
       margin-left: 43px;
@@ -110,14 +528,9 @@
     }
   }
 
-  @media screen and (min-width 900) {
-    
-  }
+  
 
-  .sbar{
-    position: sticky;
-    top: 55px;
-  }
+ 
 
   /* Firefox */
 html {
@@ -136,4 +549,9 @@ html::-webkit-scrollbar {
 
 body::-webkit-scrollbar {
   display: none;
+}
+
+
+.header .headlogo{
+  background: none;
 }

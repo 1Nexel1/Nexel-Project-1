@@ -6,7 +6,8 @@ if (cartItems.length === 0){
 }
 
 cartItems.forEach(function(item){
-  const cart = `<div class="prdcard">
+  const cart = `<div class='cartgrid'>
+      <div class="prdcard">
       <div class="prdimg">
         <img src="${item.image}" alt="${item.name}">
       </div>
@@ -21,6 +22,7 @@ cartItems.forEach(function(item){
 			
       </div>
       <div class="line"></div>
+    </div>
     </div>`
 
   cartList.insertAdjacentHTML('beforeend', cart)

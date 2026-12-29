@@ -6,11 +6,26 @@ const clickedFilter = document.querySelector('.category input:checked')
 
 let activeFilter = clickedFilter ? clickedFilter.value : 'all'
 
-let text = ''
-
 const searchForm = document.getElementById('searchbar')
 const inputText = document.getElementById('text')
 const search = document.getElementById('search')
+
+let text = ''
+
+let allProducts = []
+
+async function loadProducts() {
+	shelf.innerHTML = ' <p>Loading Products...</p>'
+	const { data, error } = await db.from('products').select('*').order('id')
+	if (error) {
+		shelf.innerHTML = '<p>Could not load Products: ' + esc(error.message) + '</p>'
+		return
+	}
+	allProducts= data
+	showProducts(allProducts)
+}
+
+
 
 
 function esc(text) {
@@ -64,12 +79,13 @@ filterButton.forEach(radio => (
 		
 	radio.addEventListener('change',()=>{
 		activeFilter = radio.value
-		showProducts(product)
+		showProducts(allProducts)
 	})
 ))
 function runSearch () {
 	text = inputText.value.trim().toLowerCase()
-	 showProducts(product)
+	 showProducts(allProducts)
+	 
 }
 
 if (search && inputText) {
@@ -87,4 +103,6 @@ if (inputText) {
   inputText.addEventListener('input', runSearch)
 }
 
-showProducts(product)
+/*showProducts(allProduct)*/
+
+loadProducts()

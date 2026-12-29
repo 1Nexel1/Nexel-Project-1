@@ -13,7 +13,7 @@ const order = document.querySelectorAll('.order .buy')
 
 function getProduct(card){
     return {
-				id: card.dataset.id,
+		id: card.dataset.id,
         name: card.querySelector('.prdname').textContent.trim(),
         image: card.querySelector('img').getAttribute('src'),
         price: card.querySelector('.order p').textContent.trim()

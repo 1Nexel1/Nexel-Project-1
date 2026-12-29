@@ -5,19 +5,19 @@ const addtoCart = document.getElementById('add')
 
 
 
-let unit = 0
+let setUnit = 0
 
 function addOne() {
     
-    unit++
-    count.textContent = unit
+    setUnit++
+    count.textContent = setUnit
     
 }
 
 function minusOne() {
-    if(unit>0){
-        unit--
-        count.textContent = unit
+    if(setUnit > 0){
+        setUnit--
+        count.textContent = setUnit
     }
 }
 

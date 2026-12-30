@@ -58,17 +58,17 @@ function productCard(p) {
 }
 function showProducts(list) {
 	const mine = pageName === 'index'
- ? list : list.filter(p => p.category.includes(pageName))
+ ? list : list.filter(p => (p.category || '').includes(pageName))
 	
 	const tagFilter = activeFilter === 'all'
-	? mine : mine.filter(p => p.category.includes(activeFilter));
+	? mine : mine.filter(p => (p.category || '').includes(activeFilter));
 
 	const words = text.split(' ')
 
 	const searchFilter = text === ''
 	? tagFilter
 	: tagFilter.filter(p => {
-		const searchable = (p.name + ' ' + p.category.join(' ')).toLowerCase()
+		const searchable = (p.name + ' ' + (p.category || '')).toLowerCase()
 		return words.every(word => searchable.includes(word))
 	})
 	shelf.innerHTML = searchFilter.length ?
@@ -83,10 +83,14 @@ filterButton.forEach(radio => (
 	})
 ))
 function runSearch () {
-	text = inputText.value.trim().toLowerCase()
-	 showProducts(allProducts)
-	 
-}
+	
+    console.log('Search triggered!')
+    console.log(inputText.value)
+
+    text = inputText.value.trim().toLowerCase()
+    showProducts(allProducts)
+	
+	}
 
 if (search && inputText) {
 	search.addEventListener('click', runSearch)
@@ -103,6 +107,9 @@ if (inputText) {
   inputText.addEventListener('input', runSearch)
 }
 
-/*showProducts(allProduct)*/
+showProducts(allProducts)
 
 loadProducts()
+
+
+

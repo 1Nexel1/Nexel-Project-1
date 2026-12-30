@@ -100,7 +100,7 @@
   }
   @media screen and (min-width: 350px){
     .nav{
-      gap: 0.9rem;
+      gap: 1.1rem;
     }
     body:not([data-page='index']) .shopcart{
       margin-bottom: -4px;
@@ -231,18 +231,30 @@
     }
     [data-page='clothing'] .prdwrap .shopcart{
       margin-left: 115px;
-      margin-bottom: -2px;
+      margin-bottom: 0px;
     }
     [data-page='device'] .prdwrap .prd{
       margin-left: 60px;
     }
     [data-page='device'] .prdwrap .shopcart{
       margin-left: 40px;
-      margin-bottom: -4px;
+      margin-bottom: 0px;
     }
     .prdwrap .prd{
       font-size: 18px;
     }
+		[data-page='wears'] .count2{
+			margin-bottom: 18px;
+			margin-left: 21px;
+		}
+		[data-page='clothing'] .count2{
+			margin-bottom: 14px;
+			margin-left: 21px;
+		}
+		[data-page='device'] .count2{
+			margin-bottom: 13px;
+			margin-left: 21px;
+		}
   }
   @media screen and (min-width: 480px) {
     [data-page='index'] .shopcart{

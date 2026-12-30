@@ -110,7 +110,6 @@
   padding: 5px;
   border-radius: 5px;
   background: linear-gradient(135deg, var(--L-dark), var(--g-dark), var(--g-gold));
-  display: none;
 }
 .category input:checked + label{
   background: linear-gradient(135deg,var(--light-gold), var(--dark-gold), var(--gold));

@@ -74,9 +74,10 @@
   border-radius: 2px;
   border: 1px solid #ba9048;
   padding: 20px;
-  margin-top: 20px;
+  margin-top: 15px;
+	padding-top: 0;
 }
-.scroll{ margin-top: 25px;
+.scroll{ margin-top: 10px;
   overflow-y: auto;
   scroll-snap-align: start;
   border-radius: 5px;

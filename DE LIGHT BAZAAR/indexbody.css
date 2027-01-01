@@ -414,7 +414,7 @@ p{
   box-sizing: border-box;   /* keeps padding and border inside the 100% width */
   width: 100%;
   margin: 0;
-  /*margin-bottom: 5px;*/
+
   
 }
 
@@ -471,4 +471,22 @@ p{
 .scroll > * {
   width: 100%;
   min-width: 0;     /* very important for grid */
+}
+
+.prdimg{ 
+  background: white;
+  width: 100%;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+  padding: 5px;
+  border-radius: 5px;
+  border: 3px solid #bc9048;
+  margin-top: 10px;
+}
+
+.prdimg img{  
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: block;
 }

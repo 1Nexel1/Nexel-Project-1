@@ -62,4 +62,8 @@ if (reSet){
 reSet.addEventListener('click', reset)
 }
 
-
+window.addEventListener('pageshow', () => {
+	bcart = Number(localStorage.getItem('bcart')) || 0
+	cartItems = JSON.parse(localStorage.getItem('cartItems')) || []
+	shopCart()
+})

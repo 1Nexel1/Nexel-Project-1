@@ -67,3 +67,7 @@ window.addEventListener('pageshow', () => {
 	cartItems = JSON.parse(localStorage.getItem('cartItems')) || []
 	shopCart()
 })
+
+window.addEventListener('pageshow', (e) => {
+	if (e.persisted) showProducts(allProducts)
+})

@@ -79,7 +79,12 @@ p{
   --frost-2:#e8eef5;  
   --frost-3:#c3cfdd;
 }
-
+.stock{
+	padding-left: 20px;
+}
+.sizesection{
+	padding-left: 20px;
+}
 .size-box{ position: relative;
   display: flex;
   flex-wrap: wrap;
@@ -102,7 +107,7 @@ p{
   border-radius: 2px;
   cursor: pointer;
 }
-.size label::selection {
+.sizesection label::selection {
   background: var(--gold);
   color: black;
 }
@@ -185,6 +190,7 @@ p{
   cursor: pointer;
   margin-left: 10px;
   transform: scale 0.1s ease-in-out;
+	
 }
 
 .plus:active,
@@ -196,6 +202,7 @@ p{
   display: flex;
   align-items: center;
 	margin-top: 10px;
+	padding-left: 20px;
 }
 .buy{
   padding-bottom: 20px;

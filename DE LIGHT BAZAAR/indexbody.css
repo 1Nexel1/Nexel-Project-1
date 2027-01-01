@@ -390,7 +390,7 @@ html{
   color: white;
   white-space: nowrap;
 }
-.buy, .add{
+.buy, .add, .remove{
   padding: 10px;
   background: linear-gradient(135deg, var(--light-gold), black, var(--purple));
   border-radius: 2px;
@@ -433,7 +433,7 @@ p{
   font-size: 16px;
   font-weight: bold;
 }
-.buy, .add{
+.buy, .add, .remove{
   width: 100%;              /* each button fills its column */
   margin: 0;                /* the grid gap handles the spacing */
 
@@ -442,7 +442,7 @@ p{
   ));
   border: 1px solid var(--light-gold);
 }
-.buy, .add{
+.buy, .add, .remove{
   color: antiquewhite;
 }
 .add{

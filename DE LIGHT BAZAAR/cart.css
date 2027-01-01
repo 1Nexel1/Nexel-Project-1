@@ -37,3 +37,19 @@ p{
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   align-content: start;
 }
+
+#cartlist .cartgrid{
+  display: flex;
+}
+
+#cartlist .cartgrid .prdcard{
+  flex: 1;
+}
+
+#cartlist .prdname{
+  overflow-wrap: break-word;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

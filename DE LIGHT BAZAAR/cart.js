@@ -1,5 +1,5 @@
 const cartList = document.getElementById('cartlist')
-const cartItems = JSON.parse(localStorage.getItem('cartItems')) || []
+let cartItems = JSON.parse(localStorage.getItem('cartItems')) || []
 
 if (cartItems.length === 0){
   cartList.textContent = 'You Have No Item in Your Cart'
@@ -19,7 +19,7 @@ cartItems.forEach(function(item){
       <p> In Stock </p>
 			
       <a href="product.html"><button class="buy"> Order </button></a>
-			
+			<button class="remove">Remove Item</button>
       </div>
       <div class="line"></div>
     </div>
@@ -27,12 +27,22 @@ cartItems.forEach(function(item){
 
   cartList.insertAdjacentHTML('beforeend', cart)
 	
-  const orderbtn = cartList.lastElementChild.querySelector('.buy')
-	
-    orderbtn.addEventListener('click',()=>{
-			
-    localStorage.setItem('selectedproduct', JSON.stringify(item))
-			
-})
+  const cardBox = cartList.lastElementChild
+  const orderbtn = cardBox.querySelector('.buy')
+  const removebtn = cardBox.querySelector('.remove')
 
+  orderbtn.addEventListener('click', () => {
+    localStorage.setItem('selectedproduct', JSON.stringify(item))
+  })
+
+  removebtn.addEventListener('click', () => {
+    cartItems = cartItems.filter(i => i.id !== item.id)
+    localStorage.setItem('cartItems', JSON.stringify(cartItems))
+    localStorage.setItem('bcart', cartItems.length)
+    cardBox.remove()
+
+    if (cartItems.length === 0) {
+      cartList.textContent = 'You Have No Item in Your Cart'
+    }
+  })
 })

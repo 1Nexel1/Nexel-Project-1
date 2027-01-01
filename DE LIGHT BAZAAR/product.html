@@ -31,26 +31,15 @@
     <p class="prdprice" id="pprice">  </p>
   </section>
   
-  <section class="size">
-    <p>Sizes: 40 - 46 Available</p>
-    <div class="size-box">
-  <input type="radio" name="sizeB" id="b40"><label for="b40">40</label>
-  
-  <input type="radio" name="sizeB" id="b41"><label for="b41">41</label>
-  
-  <input type="radio" name="sizeB" id="b42"><label for="b42">42</label>
-  
-  <input type="radio" name="sizeB" id="b43"><label for="b43">43</label>
-  
-  <input type="radio" name="sizeB" id="b44"><label for="b44">44</label>
-  
-  <input type="radio" name="sizeB" id="b45"><label for="b45">45</label>
-  
-  <input type="radio" name="sizeB" id="b46"><label for="b46">46</label>
-</div>
+  <section class="sizesection">
+		<p id="sizetext"></p>
+    <div class="size-box" id="sizevalues"></div>
   </section>
-  <section>
+
+		
+	 <section class="stock">
     <p>In Stock</p> 
+	 </section>
 
 <section class="area">
   <h1>Area to receive Product :</h1>
@@ -77,7 +66,7 @@
     <div id="count" class="count">0</div>
     <button id="plus" class="plus">+</button>
     </div>
-  </section>
+  
   
   <section class="buy">
     <button id="buyone">Buy</button>
@@ -88,7 +77,8 @@
   </section>
 
   </div>
-
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="db.js"></script>
 <script src="index.js"></script>
 <script src="product.js"></script>
 

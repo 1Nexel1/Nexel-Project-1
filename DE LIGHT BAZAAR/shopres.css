@@ -126,7 +126,7 @@
   }
   @media screen and (min-width: 380px) {
     .nav{
-      gap: 1rem;
+      gap: 1.3rem;
     }
     [data-page='wears'] .prd{
       margin-left: 90px;
@@ -147,10 +147,13 @@
       margin-left: 20px;
     }
   }
-  @media screen and (min-width: 400px) {
+  @media screen and (min-width: 400px) and (max-width: 439px) {
     .header h1{
       margin-left: 60px;
     }
+		.nav{
+			gap: 1.8rem;
+		}
     .nav .shopcart{
       margin-left: 0px;
     }
@@ -168,12 +171,8 @@
     body:not([data-page='index']).shopcart{
       margin-bottom: -5px;
     }
-     [data-page='index'] .prdwrap .prd{
-      margin-left: 140px;
-    }
-    [data-page='index'] .prdwrap .shopcart{
-      margin-left: 70px;
-    }
+     
+    
     [data-page='wears'] .prdwrap .prd{
       margin-left: 100px;
     }
@@ -451,58 +450,19 @@
    rules are equally strong the later one wins. */
 
 @media screen and (min-width: 900px) {
-
-  /* the page stops at 1200px wide and sits in the middle */
-  body:not([data-page="product"]) {
-    max-width: none;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 0;
-  }
-
-
-  /* ----- header, title, nav and search (home page) ----- */
-  .header { height: 54px; }
-  .header h1 {
-    gap: 20px;
-    font-size: 38px;
-    padding-right: 500px;
-    background: linear-gradient(135deg,
-      var(--dark-gold),
-    rgba(0,0,0)  40%,
-    rgba(123,45,74) 85%
-    );
-  }
-  .bazaar { font-size: 17px; }
-  .header .hamburger { width: 30px; height: 30px; }
-  .nav { height: 47px; padding: 2px 14px; }
-  .nav a { font-size: 19px; }
-  .carticon { width: 60px; height: 60px; }
-  .count2 { font-size: 17px; margin-left: 38px; }
-  .sbar { margin-top: 12px; margin-bottom: 12px; width: 317px; height: 36px; }
-  .searchbar input[type="text"] { font-size: 17px; }
-  .search { width: 72px; height: 34px; }
-  .top { font-size: 34px; }
-  .card1 { zoom: 1.2; }
-
-  /* ----- category pages ----- */
-  body:not([data-page="index"]) .hamburger { width: 30px; height: 30px; }
-  body:not([data-page="index"]) .prdwrap { height: 42px; }
-  body:not([data-page="index"]) .prd { font-size: 25px; margin-top: 7px; }
-  .category label { font-size: 17px; }
-
-  /* ----- home page heading ----- */
-  [data-page="index"] .prd { font-size: 32px; }
-  [data-page="index"] .scroll { margin-top: 26px; }
-
-  /* ----- product list ----- */
-  .prdname,
-  .order p,
-  .prdcard .buy,
-  .prdcard .add { font-size: 19px; }
-  .prdimg,
-  body:not([data-page="index"]) .prdimg { height: 190px; }
-  .scroll { height: 735px; }
+	[data-page='index'] .nav{
+		gap: 6rem;
+		.nav {
+			font-size: 36px;
+		}
+	}
+	[data-page='index'] .header h1{
+		margin-left: 110px;
+	}
+	.searchbar .text{
+		margin-left: 190px;
+	}
+  
 }
 
 /* 900px to 1099px: 3 columns of products */

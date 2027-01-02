@@ -113,3 +113,6 @@ loadProducts()
 
 
 
+window.addEventListener('pageshow', (e) => {
+	if (e.persisted) showProducts(allProducts)
+})

@@ -462,8 +462,15 @@
 	.searchbar .text{
 		margin-left: 190px;
 	}
-  
+	  /* ----- product list ----- */
+  .prdname,
+  .order p,
+  .prdcard .buy,
+  .prdcard .add { font-size: 19px; }
+  .scroll { height: 75vh; }
 }
+  
+
 
 /* 900px to 1099px: 3 columns of products */
 @media screen and (min-width: 900px) and (max-width: 1099px) {
@@ -536,3 +543,22 @@ body::-webkit-scrollbar {
   .prdimg,
   body:not([data-page="index"]) .prdimg { height: 190px; }
   .scroll { height: 75vh; }
+
+
+/* Firefox and newer Chrome */
+html, .category, .scroll {
+  scrollbar-width: none;
+}
+
+/* IE / old Edge */
+html {
+  -ms-overflow-style: none;
+}
+
+/* Chrome, Safari, Edge (Chromium) */
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+.category::-webkit-scrollbar,
+.scroll::-webkit-scrollbar {
+  display: none;
+}

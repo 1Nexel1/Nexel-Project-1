@@ -233,7 +233,16 @@ button:active{ position: relative;
 #request{
   border: 1px solid var(--light-gold);
 }
-
+.sizemessage{
+  color: #ff9a9a;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 10px 0 0 20px;
+  padding: 8px 10px;
+  border: 1px solid #ff9a9a;
+  border-radius: 4px;
+  background: #3a1a1a;
+}
 
 
 /* =====================================================

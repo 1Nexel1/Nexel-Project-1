@@ -77,20 +77,34 @@ addtoCart.addEventListener('click', () => {
 const sizeSection = document.getElementById('sizesection')
 const sizeText = document.getElementById('sizetext')
 const sizeValues = document.getElementById('sizevalues')
+const sizeMessage = document.getElementById('sizemessage')
 
 async function loadSizes() {
+	sizeSection.hidden = true
+	
 	if (!productSelected) return
 
 	const { data, error } = await db.from('products')
 		.select('sizetext, sizevalue')
 		.eq('id', productSelected.id)
 		.single()
+
+	
+	/*if (error) {
+		alert('Could not load sizes: ' + error.message)
+		return
+	}
+	alert('sizetext: ' + data.sizetext + ' | sizevalue: ' + data.sizevalue)
+
+	if (!data || !data.sizevalue) return*/
+
+
 	
 	if (error) {
 		console.log('Could not load products', error.message)
 	}
 	if (error || !data || !data.sizevalue) return
-
+	
 	sizeText.textContent = data.sizetext || 'Size'
 
 	data.sizevalue.split(',').forEach((value, index) => {
@@ -116,17 +130,27 @@ async function loadSizes() {
 
 loadSizes()
 
-const whatsappNumber = '2348031234567'
+
+
+
+const whatsappNumber = '+234 916 073 7310'
 const buyOne = document.getElementById('buyone')
+
+sizeMessage.addEventListener('change', () => sizeMessage.hidden = true)
+
 
 buyOne.addEventListener('click', () => {
 	if (!productSelected) return
 
 	const chosenSize = document.querySelector('input[name="sizeB"]:checked')
+		
 	if (!sizeSection.hidden && !chosenSize) {
-		alert('Please pick a size first')
-		return
+		
+		sizeMessage.hidden = false
+		
+		sizeSection.scrollIntoView({ behavior: 'smooth', block:'center' })
 	}
+	sizeMessage.hidden = true
 
 	if (!cartItems.some(i => i.id === productSelected.id)) {
 		addCart()
